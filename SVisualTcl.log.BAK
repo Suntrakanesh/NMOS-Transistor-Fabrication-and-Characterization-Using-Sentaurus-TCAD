@@ -1,0 +1,78 @@
+###########################################
+# Sentaurus Visual T-2022.03-SP2.
+# Tcl log file.
+#------------------------------------------
+# Date: Dec 05, 2026. 14:45:12.
+# Version: 33.0.7745337 (0.7745337)
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: Cadence_SERVER.
+# Machine: Linux, x86_64, x86_64.
+# Kernel: 4.18.0-553.81.1.el8_10.x86_64.
+###########################################
+
+load_file /home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos/IdVd_Vg1p8_IDVG.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> IdVd_Vg1p8_IDVG
+create_curve -axisX {ndrain OuterVoltage} -axisY {ndrain TotalCurrent} -dataset {IdVd_Vg1p8_IDVG} -plot Plot_1
+#-> Curve_1
+load_file /home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos/IdVd_Vg1p8_IDVG_60nm.plt
+#-> IdVd_Vg1p8_IDVG_60nm
+create_curve -axisX {ndrain OuterVoltage} -axisY {ndrain TotalCurrent} -dataset {IdVd_Vg1p8_IDVG_60nm} -plot Plot_1
+#-> Curve_2
+set_axis_prop -plot Plot_1 -axis y -type log
+#-> 0
+set_axis_prop -plot Plot_1 -axis y -type linear
+#-> 0
+set_legend_prop -plot Plot_1 -position {0.708241 0.846871}
+#-> 0
+set_legend_prop -plot Plot_1 -position {0.671121 0.824234}
+#-> 0
+set_legend_prop -plot Plot_1 -position {0.690423 0.842876}
+#-> 0
+set_legend_prop -plot Plot_1 -position {0.678545 0.842876}
+#-> 0
+set_curve_prop {Curve_1} -plot Plot_1 -label IdVd_Vg_1.8_impact_ionization_60nm
+#-> 0
+set_curve_prop {Curve_1} -plot Plot_1 -label IdVd_Vg_1.8_impact_ionization_60nm
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_1 -label IdVd_Vg_1.8_60nm
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_1 -label IdVd_Vg_1.8_60nm
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_1 -label IdVd_Vg_1.8_60nm
+#-> 0
+move_plot -plot Plot_1 -position {-0.502233 4.59869e-05}
+#-> 0
+zoom_plot -plot Plot_1 -reset
+set_legend_prop -plot Plot_1 -position {0.653304 0.511318}
+#-> 0
+zoom_plot -plot Plot_1 -window {0.601223 0.000206207 1.86739 0.000291821}
+zoom_plot -plot Plot_1 -window {0.843483 0.00025591 1.81873 0.000288407}
+set_axis_prop -plot Plot_1 -axis y -type log
+#-> 0
+zoom_plot -plot Plot_1 -window {1.25386 0.000273153 1.79496 0.000282206}
+zoom_plot -plot Plot_1 -reset
+create_plot -1d
+select_plots {Plot_2}
+#-> Plot_2
+#-> Plot_2
+create_curve -axisX {ndrain OuterVoltage} -axisY {ndrain TotalCurrent} -dataset {IdVd_Vg1p8_IDVG} -plot Plot_2
+#-> Curve_1
+select_plots {Plot_1}
+#-> Plot_1
+select_plots {Plot_2}
+#-> Plot_2
+select_plots {Plot_1}
+#-> Plot_1
+set_legend_prop -plot Plot_1 -position {0.347058 0.511318}
+#-> 0
+set_axis_prop -plot Plot_1 -axis y -type linear
+#-> 0
+select_plots {Plot_2}
+#-> Plot_2
+set_legend_prop -plot Plot_2 -position {0.402985 0.772304}
+#-> 0

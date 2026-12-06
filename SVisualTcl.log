@@ -1,0 +1,139 @@
+###########################################
+# Sentaurus Visual T-2022.03-SP2.
+# Tcl log file.
+#------------------------------------------
+# Date: Dec 05, 2026. 17:14:45.
+# Version: 33.0.7745337 (0.7745337)
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: Cadence_SERVER.
+# Machine: Linux, x86_64, x86_64.
+# Kernel: 4.18.0-553.81.1.el8_10.x86_64.
+###########################################
+
+load_file /home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos/IdVd_Vg1p8_IDVG.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> IdVd_Vg1p8_IDVG
+create_curve -axisX {ndrain OuterVoltage} -axisY {ndrain TotalCurrent} -dataset {IdVd_Vg1p8_IDVG} -plot Plot_1
+#-> Curve_1
+load_file /home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos/IdVd_Vg1p8_IDVG_60nm.plt
+#-> IdVd_Vg1p8_IDVG_60nm
+create_curve -axisX {ndrain OuterVoltage} -axisY {ndrain TotalCurrent} -dataset {IdVd_Vg1p8_IDVG_60nm} -plot Plot_1
+#-> Curve_2
+set_curve_prop {Curve_1} -plot Plot_1 -label IdVd_Vg_1.8_impact_ionization_60nm
+#-> 0
+set_curve_prop {Curve_1} -plot Plot_1 -label IdVd_Vg_1.8_impact_ionization_60nm
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_1 -label IdVd_Vg_1.8_60nm
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_1 -label IdVd_Vg_1.8_60nm
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_1 -label IdVd_Vg_1.8_60nm
+#-> 0
+set_legend_prop -plot Plot_1 -position {0.709725 0.77763}
+#-> 0
+load_file /home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos/IDVG.tdr -fod
+create_plot -dataset IDVG
+select_plots {Plot_IDVG}
+#-> Plot_IDVG
+#-> Plot_IDVG
+#-> IDVG
+select_plots {Plot_1}
+#-> Plot_1
+set_legend_prop -plot Plot_1 -position {0.457862 0.715047}
+#-> 0
+select_plots {Plot_IDVG}
+#-> Plot_IDVG
+load_file /home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos/IDVG.tdr -fod
+create_plot -dataset IDVG_2
+select_plots {Plot_IDVG_2}
+#-> Plot_IDVG_2
+#-> Plot_IDVG_2
+#-> IDVG_2
+select_plots {Plot_IDVG}
+#-> Plot_IDVG
+set_legend_prop -plot Plot_IDVG -position {0.802985 0.5} -size {0.23864 0.3}
+#-> 0
+set_field_prop Abs(ElectricField-V) -plot Plot_IDVG -geom IDVG -show_bands
+#-> 0
+set_field_prop Abs(ElectricField-V) -plot Plot_IDVG -geom IDVG -show
+#-> 0
+set_field_prop Abs(ElectricField-V) -plot Plot_IDVG -geom IDVG -hide
+#-> 0
+set_field_prop Abs(ElectricField-V) -plot Plot_IDVG -geom IDVG -show
+#-> 0
+set_field_prop Abs(ElectricField-V) -plot Plot_IDVG -geom IDVG -hide
+#-> 0
+set_field_prop Abs(ElectricField-V) -plot Plot_IDVG -geom IDVG -show
+#-> 0
+set_field_prop Abs(ElectricField-V) -plot Plot_IDVG -geom IDVG -hide
+#-> 0
+select_plots {Plot_IDVG_2}
+#-> Plot_IDVG_2
+set_field_prop ImpactIonization -plot Plot_IDVG_2 -geom IDVG_2 -show_bands
+#-> 0
+select_plots {Plot_1}
+#-> Plot_1
+set_legend_prop -plot Plot_1 -position {0.457862 0.682875}
+#-> 0
+set_axis_prop -plot Plot_1 -axis y -type log
+#-> 0
+set_axis_prop -plot Plot_1 -axis y -type linear
+#-> 0
+zoom_plot -plot Plot_1 -window {0.6768 0.000238624 1.8396 0.00028464}
+set_axis_prop -plot Plot_1 -axis y -type log
+#-> 0
+set_axis_prop -plot Plot_1 -axis y -type linear
+#-> 0
+set_axis_prop -plot Plot_1 -axis y -type log
+#-> 0
+set_axis_prop -plot Plot_1 -axis y -type linear
+#-> 0
+zoom_plot -plot Plot_1 -reset
+set_legend_prop -plot Plot_1 -position {0.457862 0.656065}
+#-> 0
+zoom_plot -plot Plot_1 -reset
+zoom_plot -plot Plot_1 -window {-0.0792 9.03481e-05 1.854 0.000303814}
+zoom_plot -plot Plot_1 -window {-0.0687503 9.46346e-05 1.80523 0.000302956}
+zoom_plot -plot Plot_1 -reset
+zoom_plot -plot Plot_1 -window {-0.036 0.000188772 1.8432 0.000301257}
+set_legend_prop -plot Plot_1 -position {0.463824 0.583679}
+#-> 0
+zoom_plot -plot Plot_1 -reset
+zoom_plot -plot Plot_1 -window {0.0504 0.000121026 1.818 0.000289753}
+zoom_plot -plot Plot_1 -window {1.14586 0.000247741 1.83416 0.000291108}
+zoom_plot -plot Plot_1 -reset
+zoom_plot -plot Plot_1 -window {-0.0468 0.000223285 1.8828 0.000312761}
+set_legend_prop -plot Plot_1 -position {0.198548 0.774028}
+#-> 0
+zoom_plot -plot Plot_1 -reset
+set_legend_prop -plot Plot_1 -position {0.423585 0.698961}
+#-> 0
+set_window_full -on
+#-> 0
+set_window_full -off
+#-> 0
+zoom_plot -plot Plot_1 -window {0.5256 0.000214337 1.8252 0.000312761}
+set_legend_prop -plot Plot_1 -position {0.191096 0.816923}
+#-> 0
+zoom_plot -plot Plot_1 -reset
+set_legend_prop -plot Plot_1 -position {0.363973 0.572955}
+#-> 0
+zoom_plot -plot Plot_1 -window {-0.072 0.000211781 1.8576 0.000302536}
+set_legend_prop -plot Plot_1 -position {0.177684 0.822285}
+#-> 0
+set_window_full -on
+#-> 0
+select_plots {Plot_IDVG}
+#-> Plot_IDVG
+set_legend_prop -plot Plot_IDVG -position {0.7934 0.495506} -size {0.23864 0.3}
+#-> 0
+select_plots {Plot_IDVG_2}
+#-> Plot_IDVG_2
+set_legend_prop -plot Plot_IDVG_2 -position {0.784026 0.504494} -size {0.238617 0.3}
+#-> 0
+exit 0
+ 

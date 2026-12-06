@@ -1,0 +1,59 @@
+
+****************************************************************************
+***                       Sentaurus Workbench gjob                       ***
+***                        Version T-2022.03-SP2                         ***
+***                      (0.7745337, x86_64, Linux)                      ***
+***                                                                      ***
+***                Copyright (c) 1994-2022 Synopsys, Inc.                ***
+***                                                                      ***
+***  This software and the associated documentation are confidential     ***
+***  and proprietary to Synopsys, Inc.  Your use or disclosure of this   ***
+***  software is subject to the terms and conditions of a written        ***
+***  license agreement between you, or your company, and Synopsys, Inc.  ***
+****************************************************************************
+
+gjob is running on host 'Cadence_SERVER' by user 'mtech53'
+Binary '/home/synopsys/sentaurus/T-2022.03-SP2/bin/../tcad/current/linux64/bin/gjob'
+Command line options '-verbose -nice 19 --max_threads 1 -job 1 -swb_pid 3229013 -gsub_pid 3297626 -gsub_host Cadence_SERVER -gsub_port 44385 /home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos'
+Current directory '/home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos'
+Project organization 'Traditional'
+Some relevant environment variables:
+	STROOT=/home/synopsys/sentaurus/T-2022.03-SP2/bin/..
+	STRELEASE=current
+	STROOT_LIB=/home/synopsys/sentaurus/T-2022.03-SP2/bin/../tcad/current/lib
+	STDB=/home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos
+	DATEX=/home/synopsys/sentaurus/T-2022.03-SP2/bin/../tcad/current/lib/datexcodes.txt
+	DISPLAY=:10.0
+
+Project '/home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos'
+Loading global tool database '/home/synopsys/sentaurus/T-2022.03-SP2/bin/../tcad/current/lib/glib2/tooldb.tcl'
+INITIALIZING PREPROCESSOR:
+Application mode: traditional
+Loading project tree '/home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos/gtree.dat'
+Loading jobs and dependence graph '"/home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos/gexec.cmd"'
+Loading project variables '/home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos/sprocess_fps.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos/sprocess_fps.cmd for node 1
++++Preprocessing results written to /home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos/pp1_fps.cmd
+Executing 'sprocess' binary in original user environment
+Start Simulation section
+10:42:24 Dec 05 2026     job 1 <sprocess> started on host 'Cadence_SERVER': "sprocess --max_threads 1  -u n1_fps.cmd"
+10:44:29 Dec 05 2026 +++ job 1 <sprocess> done: exit(0)
+End Simulation section
+Start Epilogue section
+10:44:29 Dec 05 2026 *** job 1 pre/post execution: eval "  gjob::find_extracted_vars "/home/mtech53/Desktop/synopsys_work_AS2026/own_exp/nmos" n1_fps.out 1; catch {os_cp "n1_mdr.cmd" "n1_msh.cmd"}; catch {os_cp "n1_mdr.bnd" "n1_msh.bnd"} "
+End Epilogue section
+Job succeeded
+gjob exits with status 0

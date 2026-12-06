@@ -1,0 +1,81 @@
+# Copyright (C) 1994-2019 Synopsys Inc.
+# swbtree vcurrent
+
+# --- simulation flow
+sprocess sprocess "" {}
+sprocess Energy_APT "80" {80}
+sprocess Energy_Well "200" {200}
+sprocess Time_WellAnneal "10" {10}
+sprocess Dose_Halo "0.25e13" {0.25e13}
+sprocess Dose_APT "1e13" {5.3e13}
+sprocess Temp_WellAnneal "1050" {1050}
+sprocess Dose_Well "1E-13" {1.08e14 1.82e14 214}
+sprocess Dose_Vt "2e12" {4e13}
+sprocess Time_GateOx "10" {10}
+sprocess Temp_GateOx "850" {850}
+sprocess Temp_PolyReox "900" {900}
+sprocess Time_PolyReox "10" {10}
+sprocess Dose_LDD "4e14" {0.227e14}
+sprocess Energy_LDD "10" {10 10}
+sprocess Temp_LDDAnneal "1050" {1050}
+sprocess Time_LDDAnneal "0.1" {0.1}
+sprocess Energy_Halo "20" {20}
+sprocess Temp_HaloAnneal "1050" {1050}
+sprocess Time_HaloAnneal "5" {5}
+sprocess Dose_HDD "5e15" {0.625e15 0.6e15}
+sprocess Energy_HDD "40" {55.71 56 55}
+sprocess Temp_HDDAnneal "1050" {1050}
+sprocess Time_HDDAnneal "10" {10}
+sprocess Energy_Vt "25" {25}
+# --- variables
+# --- scenarios and parameter specs
+scenario default Energy_APT ""
+scenario default Energy_Well ""
+scenario default Time_WellAnneal ""
+scenario default Dose_Halo ""
+scenario default Dose_APT ""
+scenario default Temp_WellAnneal ""
+scenario default Dose_Well ""
+scenario default Dose_Vt ""
+scenario default Time_GateOx ""
+scenario default Temp_GateOx ""
+scenario default Temp_PolyReox ""
+scenario default Time_PolyReox ""
+scenario default Dose_LDD ""
+scenario default Energy_LDD ""
+scenario default Temp_LDDAnneal ""
+scenario default Time_LDDAnneal ""
+scenario default Energy_Halo ""
+scenario default Temp_HaloAnneal ""
+scenario default Time_HaloAnneal ""
+scenario default Dose_HDD ""
+scenario default Energy_HDD ""
+scenario default Temp_HDDAnneal ""
+scenario default Time_HDDAnneal ""
+scenario default Energy_Vt ""
+# --- simulation tree
+0 24 0 {} {default} 0
+1 23 24 {80} {default} 0
+2 6 23 {200} {default} 0
+3 15 6 {10} {default} 0
+4 3 15 {0.25e13} {default} 0
+5 5 3 {5.3e13} {default} 0
+6 2 5 {1050} {default} 0
+7 4 2 {1.08e14} {default} 0
+8 7 4 {4e13} {default} 0
+9 8 7 {10} {default} 0
+10 9 8 {850} {default} 0
+11 10 9 {900} {default} 0
+12 11 10 {10} {default} 0
+13 12 11 {0.227e14} {default} 0
+14 13 12 {10} {default} 0
+15 14 13 {1050} {default} 0
+16 16 14 {0.1} {default} 0
+17 17 16 {20} {default} 0
+18 18 17 {1050} {default} 0
+19 19 18 {5} {default} 0
+20 20 19 {0.625e15} {default} 0
+21 21 20 {55.71} {default} 0
+22 22 21 {1050} {default} 0
+23 25 22 {10} {default} 0
+24 1 25 {25} {default} 0
