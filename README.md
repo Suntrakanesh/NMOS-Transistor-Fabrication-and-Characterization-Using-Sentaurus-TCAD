@@ -29,9 +29,9 @@ The $180\text{ nm}$ NMOS device is fabricated in **Sentaurus Process** (`sproces
 
 | Channel & Source/Drain Profiles | LDD Junction Depth Splits ($30\text{ nm}$, $45\text{ nm}$, $60\text{ nm}$) |
 | :---: | :---: |
-| ![Boron Channel Profile](images/boron_channel_profile.png)<br>*Channel Boron Concentration Profile* | ![LDD 30nm Profile](images/ldd_profile_30nm.png)<br>*$30\text{ nm}$ LDD Depth ($10\text{ keV}$)* |
-| ![LDD Doping Profile](images/ldd_doping_profile.png)<br>*Arsenic LDD Doping Profile* | ![LDD 45nm Profile](images/ldd_profile_45nm.png)<br>*$45\text{ nm}$ LDD Depth ($32\text{ keV}$)* |
-| ![HDD Doping Profile](images/hdd_doping_profile.png)<br>*Source/Drain HDD Profile ($120\text{ nm}$ Depth)* | ![LDD 60nm Profile](images/ldd_profile_60nm.png)<br>*$60\text{ nm}$ LDD Depth ($50\text{ keV}$)* |
+| ![Boron Channel Profile](images/boron_channel_profile.png)<br>*Channel Boron Concentration Profile* | ![LDD 30nm Profile](images/ldd_profile_30nm.png)<br>*30nm LDD Depth; Energy - 10keV* |
+| ![LDD Doping Profile](images/ldd_doping_profile.png)<br>*Arsenic LDD Doping Profile* | ![LDD 45nm Profile](images/ldd_profile_45nm.png)<br>*45nm LDD Depth; Energy - 32keV* |
+| ![HDD Doping Profile](images/hdd_doping_profile.png)<br>*Source/Drain HDD Profile 120nm Depth)* | ![LDD 60nm Profile](images/ldd_profile_60nm.png)<br>*60nm LDD Depth; Energy - 50keV* |
 
 ## 📊 Simulation Results & Device Physics
 
